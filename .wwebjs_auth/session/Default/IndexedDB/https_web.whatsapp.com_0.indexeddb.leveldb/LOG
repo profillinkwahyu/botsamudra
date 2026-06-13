@@ -1,0 +1,41 @@
+2026/06/13-14:55:06.111 e68 Creating DB C:\Users\LENOVO\Documents\bot-samudra\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb since it was missing.
+2026/06/13-14:55:06.132 e68 Reusing MANIFEST C:\Users\LENOVO\Documents\bot-samudra\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/06/13-14:56:31.792 49c Level-0 table #5: started
+2026/06/13-14:56:31.834 49c Level-0 table #5: 1066693 bytes OK
+2026/06/13-14:56:31.840 49c Delete type=0 #3
+2026/06/13-14:56:34.370 49c Level-0 table #7: started
+2026/06/13-14:56:34.414 49c Level-0 table #7: 1014460 bytes OK
+2026/06/13-14:56:34.418 49c Delete type=0 #4
+2026/06/13-14:56:34.428 49c Compacting 1@1 + 1@2 files
+2026/06/13-14:56:34.495 49c Generated table #8@1: 21510 keys, 968775 bytes
+2026/06/13-14:56:34.495 49c Compacted 1@1 + 1@2 files => 968775 bytes
+2026/06/13-14:56:34.499 49c compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/13-14:56:34.500 49c Delete type=2 #5
+2026/06/13-14:56:34.500 49c Delete type=2 #7
+2026/06/13-14:56:43.530 49c Level-0 table #10: started
+2026/06/13-14:56:43.572 49c Level-0 table #10: 1121726 bytes OK
+2026/06/13-14:56:43.576 49c Delete type=0 #6
+2026/06/13-14:56:43.587 49c Compacting 1@1 + 1@2 files
+2026/06/13-14:56:43.662 49c Generated table #11@1: 26597 keys, 1550987 bytes
+2026/06/13-14:56:43.662 49c Compacted 1@1 + 1@2 files => 1550987 bytes
+2026/06/13-14:56:43.666 49c compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/13-14:57:15.489 49c Level-0 table #13: started
+2026/06/13-14:57:15.536 49c Level-0 table #13: 1130115 bytes OK
+2026/06/13-14:57:15.541 49c Delete type=2 #8
+2026/06/13-14:57:15.541 49c Delete type=0 #9
+2026/06/13-14:57:15.541 49c Delete type=2 #10
+2026/06/13-14:57:15.547 49c Compacting 1@1 + 1@2 files
+2026/06/13-14:57:15.655 49c Generated table #14@1: 30807 keys, 1942232 bytes
+2026/06/13-14:57:15.655 49c Compacted 1@1 + 1@2 files => 1942232 bytes
+2026/06/13-14:57:15.659 49c compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/13-15:01:30.357 49c Level-0 table #16: started
+2026/06/13-15:01:30.401 49c Level-0 table #16: 1174843 bytes OK
+2026/06/13-15:01:30.406 49c Delete type=2 #11
+2026/06/13-15:01:30.406 49c Delete type=0 #12
+2026/06/13-15:01:30.406 49c Delete type=2 #13
+2026/06/13-15:01:36.576 49c Compacting 1@1 + 1@2 files
+2026/06/13-15:01:36.663 49c Generated table #17@1: 34511 keys, 2060410 bytes
+2026/06/13-15:01:36.663 49c Compacted 1@1 + 1@2 files => 2060410 bytes
+2026/06/13-15:01:36.667 49c compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/06/13-15:01:36.667 49c Delete type=2 #14
+2026/06/13-15:01:36.667 49c Delete type=2 #16

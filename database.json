@@ -1,0 +1,34 @@
+{
+  "statusDiskusi": false,
+  "peserta": [
+    {
+      "id": "6285950229734@c.us",
+      "nama": "~",
+      "strikeCount": 0,
+      "absenSesiIni": true
+    },
+    {
+      "id": "6285196223572@c.us",
+      "nama": "Anggota",
+      "strikeCount": 3,
+      "absenSesiIni": false
+    },
+    {
+      "id": "6285784168490@c.us",
+      "nama": ".",
+      "strikeCount": 1,
+      "absenSesiIni": false
+    }
+  ],
+  "notulen": [
+    "1. [anjeng]",
+    "2. [Bot kontol]"
+  ],
+  "voting": {
+    "aktif": false,
+    "topik": "",
+    "opsiA": 0,
+    "opsiB": 0,
+    "sudahVote": []
+  }
+}

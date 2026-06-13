@@ -1,0 +1,14 @@
+2026/06/13-15:50:30.250 2ef0 Reusing MANIFEST C:\Users\LENOVO\Documents\bot-samudra\.wwebjs_auth\session-bot-samudra\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/06/13-15:50:30.250 2ef0 Recovering log #19
+2026/06/13-15:50:30.262 2ef0 Reusing old log C:\Users\LENOVO\Documents\bot-samudra\.wwebjs_auth\session-bot-samudra\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000019.log 
+2026/06/13-15:55:50.174 ac4 Level-0 table #25: started
+2026/06/13-15:55:50.221 ac4 Level-0 table #25: 1558603 bytes OK
+2026/06/13-15:55:50.225 ac4 Delete type=0 #19
+2026/06/13-15:55:55.098 2ef0 Compacting 1@1 + 2@2 files
+2026/06/13-15:55:55.296 2ef0 Generated table #26@1: 32844 keys, 2218199 bytes
+2026/06/13-15:55:55.332 2ef0 Generated table #27@1: 16275 keys, 575878 bytes
+2026/06/13-15:55:55.333 2ef0 Compacted 1@1 + 2@2 files => 2794077 bytes
+2026/06/13-15:55:55.336 2ef0 compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/06/13-15:55:55.337 2ef0 Delete type=2 #21
+2026/06/13-15:55:55.337 2ef0 Delete type=2 #22
+2026/06/13-15:55:55.337 2ef0 Delete type=2 #25
